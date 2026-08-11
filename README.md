@@ -1,1 +1,1 @@
-# my-seoond-repositry
+# my-second-repositry
